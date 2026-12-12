@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// One recipe line, 150 characters: three ingredients (scallops, butter,
+// One recipe line, 155 characters: three ingredients (scallops, butter,
 // lemon) plus the exact trick (pat dry, 90-second sear in foaming nutty
 // brown butter, lemon zest to finish). No trailing newline, so the gate
 // counts the line itself and nothing else.
